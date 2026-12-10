@@ -54,7 +54,12 @@ npm run lint
 
 ## Deployment
 
-The production site is hosted on Vercel:
+The production site is hosted on Vercel and deploys automatically from the `main` branch on every push.
+
+- **Production:** https://breakout-six-rho.vercel.app
+- **Repository:** https://github.com/sidx1-scratch/breakout
+
+Manual deployments are still available:
 
 ```bash
 vercel deploy --prod
