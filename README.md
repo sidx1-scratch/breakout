@@ -2,7 +2,7 @@
 
 A visual systems architecture editor for mapping software systems, infrastructure, and data flows.
 
-**Live demo:** https://breakout-six-rho.vercel.app
+**Live demo:** https://breakout-editor.vercel.app
 
 breakout is a design and visualization tool — it does not execute workflows or generate application code.
 
@@ -56,7 +56,7 @@ npm run lint
 
 The production site is hosted on Vercel and deploys automatically from the `main` branch on every push.
 
-- **Production:** https://breakout-six-rho.vercel.app
+- **Production:** https://breakout-editor.vercel.app
 - **Repository:** https://github.com/sidx1-scratch/breakout
 
 Manual deployments are still available:
